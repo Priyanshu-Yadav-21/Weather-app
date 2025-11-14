@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    color: white;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .weather-container {
+    background: linear-gradient(to bottom, #001c2e, #057c7c);
+    border-radius: 20px;
+    width: 320px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+  }
+  
+  .top-section {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  
+  .date {
+    font-size: 14px;
+    color: #eee;
+    margin-bottom: 10px;
+  }
+  
+  /* 🔍 Search Box */
+  .search-box {
+    margin: 10px 0 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .search-box input {
+    padding: 10px;
+    width: 160px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #333;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  .search-box button {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    background-color: #00bcd4;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .search-box button:hover {
+    background-color: #0198a8;
+  }
+  
+  .city {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 5px 0 15px;
+  }
+  
+  .icon img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .description {
+    font-size: 16px;
+    margin: 10px 0;
+  }
+  
+  .temp {
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  /* 📅 Forecast Box */
+  .forecast {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+  }
+  
+  .day {
+    flex: 1 0 28%;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 5px;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+  }
+  
+  .day:hover {
+    transform: scale(1.05);
+  }
+  
+  .day p {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  
+  .day img {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 5px;
+  }
+  
+  .day span {
+    font-size: 14px;
+  }
+  
